@@ -4,6 +4,7 @@ import { usePlanner } from "../state/PlannerContext";
 
 const primary = [
   { to: "/", label: "Find Courses", end: true },
+  { to: "/catalog", label: "All Courses" },
   { to: "/schedule", label: "My Schedule", showCount: true },
   { to: "/compare", label: "Compare" },
   { to: "/progress", label: "My Courses" },

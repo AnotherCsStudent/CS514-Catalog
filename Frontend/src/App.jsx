@@ -5,6 +5,7 @@ import Schedule from "./pages/Schedule";
 import Compare from "./pages/Compare";
 import Progress from "./pages/Progress";
 import Shared from "./pages/Shared";
+import CourseCatalog from "./pages/CourseCatalog";
 import Overview from "./pages/Overview";
 import About from "./pages/About";
 import Blog from "./pages/Blog";
@@ -37,6 +38,7 @@ export default function App({ loadError, curriculumError }) {
           <Route path="/compare" element={<Compare />} />
           <Route path="/progress" element={<Progress />} />
           <Route path="/shared" element={<Shared />} />
+          <Route path="/catalog" element={<CourseCatalog />} />
           <Route path="/overview" element={<Overview />} />
           <Route path="/about" element={<About />} />
           <Route path="/blog" element={<Blog />} />
