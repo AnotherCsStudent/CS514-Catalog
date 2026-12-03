@@ -46,3 +46,343 @@
 {"keyword": "CCS", "results": 23, "over_limit": false, "at": "2026-10-20T01:14:16.589770+00:00"}
 {"keyword": "CFD", "results": 45, "over_limit": false, "at": "2026-10-20T01:16:18.352655+00:00"}
 {"keyword": "CHIN", "results": 7, "over_limit": false, "at": "2026-10-20T01:20:16.703249+00:00"}
+{"keyword": "CHEM", "results": 45, "over_limit": false, "at": "2026-10-20T01:21:11.864679+00:00"}
+{"keyword": "CHIN", "results": 7, "over_limit": false, "at": "2026-10-20T01:22:13.951394+00:00"}
+{"keyword": "C P", "results": 14, "over_limit": false, "at": "2026-10-20T01:22:27.021814+00:00"}
+{"keyword": "CIV E", "results": 29, "over_limit": false, "at": "2026-10-20T01:23:20.778803+00:00"}
+{"keyword": "CLASS", "results": 75, "over_limit": true, "at": "2026-10-20T01:26:34.217146+00:00"}
+{"keyword": "CLASS 0", "results": 0, "over_limit": false, "at": "2026-10-20T01:26:42.044678+00:00"}
+{"keyword": "CLASS 1", "results": 1, "over_limit": false, "at": "2026-10-20T01:26:48.523909+00:00"}
+{"keyword": "CLASS 2", "results": 2, "over_limit": false, "at": "2026-10-20T01:27:00.730034+00:00"}
+{"keyword": "CLASS 3", "results": 5, "over_limit": false, "at": "2026-10-20T01:27:17.283422+00:00"}
+{"keyword": "CLASS 4", "results": 0, "over_limit": false, "at": "2026-10-20T01:27:46.965942+00:00"}
+{"keyword": "CLASS 5", "results": 0, "over_limit": false, "at": "2026-10-20T01:27:52.471981+00:00"}
+{"keyword": "CLASS 6", "results": 0, "over_limit": false, "at": "2026-10-20T01:27:57.858781+00:00"}
+{"keyword": "CLASS 7", "results": 0, "over_limit": false, "at": "2026-10-20T01:28:03.285628+00:00"}
+{"keyword": "CLASS 8", "results": 0, "over_limit": false, "at": "2026-10-20T01:28:08.790396+00:00"}
+{"keyword": "CLASS 9", "results": 0, "over_limit": false, "at": "2026-10-20T01:28:14.274946+00:00"}
+{"keyword": "COMM", "results": 75, "over_limit": true, "at": "2026-10-20T01:28:20.089673+00:00"}
+{"keyword": "COMM 0", "results": 0, "over_limit": false, "at": "2026-10-20T01:28:25.676707+00:00"}
+{"keyword": "COMM 1", "results": 2, "over_limit": false, "at": "2026-10-20T01:28:32.829011+00:00"}
+{"keyword": "COMM 2", "results": 3, "over_limit": false, "at": "2026-10-20T01:28:56.214543+00:00"}
+{"keyword": "COMM 3", "results": 7, "over_limit": false, "at": "2026-10-20T01:29:24.484979+00:00"}
+{"keyword": "COMM 4", "results": 22, "over_limit": false, "at": "2026-10-20T01:30:01.578718+00:00"}
+{"keyword": "COMM 5", "results": 3, "over_limit": false, "at": "2026-10-20T01:31:57.041410+00:00"}
+{"keyword": "COMM 6", "results": 3, "over_limit": false, "at": "2026-10-20T01:32:18.469806+00:00"}
+{"keyword": "COMM 7", "results": 6, "over_limit": false, "at": "2026-10-20T01:32:39.896908+00:00"}
+{"keyword": "COMM 8", "results": 0, "over_limit": false, "at": "2026-10-20T01:33:14.789746+00:00"}
+{"keyword": "COMM 9", "results": 0, "over_limit": false, "at": "2026-10-20T01:33:20.249263+00:00"}
+{"keyword": "CINTS", "results": 3, "over_limit": false, "at": "2026-10-20T01:33:27.311151+00:00"}
+{"keyword": "COMP", "results": 75, "over_limit": true, "at": "2026-10-20T01:33:48.818782+00:00"}
+{"keyword": "COMP 0", "results": 0, "over_limit": false, "at": "2026-10-20T01:33:54.555211+00:00"}
+{"keyword": "COMP 1", "results": 2, "over_limit": false, "at": "2026-10-20T01:34:01.665303+00:00"}
+{"keyword": "COMP 2", "results": 3, "over_limit": false, "at": "2026-10-20T01:34:08.699266+00:00"}
+{"keyword": "COMP 3", "results": 2, "over_limit": false, "at": "2026-10-20T01:34:17.364779+00:00"}
+{"keyword": "COMP 4", "results": 7, "over_limit": false, "at": "2026-10-20T01:34:24.491680+00:00"}
+{"keyword": "COMP 5", "results": 8, "over_limit": false, "at": "2026-10-20T01:34:31.518512+00:00"}
+{"keyword": "COMP 6", "results": 6, "over_limit": false, "at": "2026-10-20T01:34:43.185418+00:00"}
+{"keyword": "COMP 7", "results": 6, "over_limit": false, "at": "2026-10-20T01:35:09.694536+00:00"}
+{"keyword": "COMP 8", "results": 7, "over_limit": false, "at": "2026-10-20T01:35:36.693633+00:00"}
+{"keyword": "COMP 9", "results": 0, "over_limit": false, "at": "2026-10-20T01:36:23.977407+00:00"}
+{"keyword": "COMPE", "results": 31, "over_limit": false, "at": "2026-10-20T01:36:32.588645+00:00"}
+{"keyword": "CON E", "results": 17, "over_limit": false, "at": "2026-10-20T01:38:47.498165+00:00"}
+{"keyword": "CON M", "results": 2, "over_limit": false, "at": "2026-10-20T01:40:19.171581+00:00"}
+{"keyword": "CSP", "results": 51, "over_limit": false, "at": "2026-10-20T01:40:36.581585+00:00"}
+{"keyword": "CM", "results": 2, "over_limit": false, "at": "2026-10-20T01:45:03.373547+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T01:45:10.483720+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T02:11:04.317309+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T03:08:43.206663+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T03:27:38.954919+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T03:48:10.341815+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T04:12:33.127132+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T04:14:35.407792+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T04:31:16.530948+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T04:33:23.300113+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T05:12:00.764015+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T05:30:44.336455+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T05:48:17.123876+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T06:08:12.142406+00:00"}
+{"keyword": "CJ", "results": 0, "over_limit": false, "at": "2026-10-20T06:43:54.702931+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-20T07:19:51.866268+00:00"}
+{"keyword": "CY", "results": 9, "over_limit": false, "at": "2026-10-21T02:26:14.921358+00:00"}
+{"keyword": "DANCE", "results": 38, "over_limit": false, "at": "2026-10-21T02:26:37.110116+00:00"}
+{"keyword": "DPT", "results": 15, "over_limit": false, "at": "2026-10-21T02:29:25.611341+00:00"}
+{"keyword": "DLE", "results": 21, "over_limit": false, "at": "2026-10-21T02:30:49.737030+00:00"}
+{"keyword": "ECON", "results": 43, "over_limit": false, "at": "2026-10-21T02:32:49.321157+00:00"}
+{"keyword": "ED", "results": 75, "over_limit": true, "at": "2026-10-21T02:36:15.677408+00:00"}
+{"keyword": "ED 0", "results": 0, "over_limit": false, "at": "2026-10-21T02:36:21.456296+00:00"}
+{"keyword": "ED 1", "results": 1, "over_limit": false, "at": "2026-10-21T02:36:28.719928+00:00"}
+{"keyword": "ED 2", "results": 2, "over_limit": false, "at": "2026-10-21T02:36:35.793990+00:00"}
+{"keyword": "ED 3", "results": 0, "over_limit": false, "at": "2026-10-21T02:36:51.312262+00:00"}
+{"keyword": "ED 4", "results": 4, "over_limit": false, "at": "2026-10-21T02:36:58.345534+00:00"}
+{"keyword": "ED 5", "results": 0, "over_limit": false, "at": "2026-10-21T02:37:23.871485+00:00"}
+{"keyword": "ED 6", "results": 1, "over_limit": false, "at": "2026-10-21T02:37:30.924835+00:00"}
+{"keyword": "ED 7", "results": 4, "over_limit": false, "at": "2026-10-21T02:37:43.400422+00:00"}
+{"keyword": "ED 8", "results": 10, "over_limit": false, "at": "2026-10-21T02:38:10.593768+00:00"}
+{"keyword": "ED 9", "results": 1, "over_limit": false, "at": "2026-10-21T02:39:10.299302+00:00"}
+{"keyword": "EDL", "results": 12, "over_limit": false, "at": "2026-10-21T02:39:22.716052+00:00"}
+{"keyword": "E E", "results": 75, "over_limit": true, "at": "2026-10-21T02:40:30.973138+00:00"}
+{"keyword": "E E 0", "results": 0, "over_limit": false, "at": "2026-10-21T02:40:36.997569+00:00"}
+{"keyword": "E E 1", "results": 7, "over_limit": false, "at": "2026-10-21T02:40:44.222836+00:00"}
+{"keyword": "E E 2", "results": 20, "over_limit": false, "at": "2026-10-21T02:40:57.599689+00:00"}
+{"keyword": "E E 3", "results": 30, "over_limit": false, "at": "2026-10-21T02:41:21.569262+00:00"}
+{"keyword": "E E 4", "results": 47, "over_limit": false, "at": "2026-10-21T02:42:12.776244+00:00"}
+{"keyword": "E E 5", "results": 23, "over_limit": false, "at": "2026-10-21T02:43:51.473125+00:00"}
+{"keyword": "E E 6", "results": 33, "over_limit": false, "at": "2026-10-21T02:44:24.378513+00:00"}
+{"keyword": "E E 7", "results": 24, "over_limit": false, "at": "2026-10-21T02:44:58.235027+00:00"}
+{"keyword": "E E 8", "results": 11, "over_limit": false, "at": "2026-10-21T02:45:42.242202+00:00"}
+{"keyword": "E E 9", "results": 0, "over_limit": false, "at": "2026-10-21T02:45:47.775214+00:00"}
+{"keyword": "ENGR", "results": 17, "over_limit": false, "at": "2026-10-21T02:45:53.444092+00:00"}
+{"keyword": "ECL", "results": 58, "over_limit": false, "at": "2026-10-21T02:46:21.620891+00:00"}
+{"keyword": "ENV E", "results": 25, "over_limit": false, "at": "2026-10-21T02:51:21.211623+00:00"}
+{"keyword": "ENV S", "results": 6, "over_limit": false, "at": "2026-10-21T02:52:51.575353+00:00"}
+{"keyword": "EUROP", "results": 11, "over_limit": false, "at": "2026-10-21T02:53:19.055762+00:00"}
+{"keyword": "ENS", "results": 75, "over_limit": true, "at": "2026-10-21T02:53:46.379117+00:00"}
+{"keyword": "ENS 0", "results": 0, "over_limit": false, "at": "2026-10-21T02:53:51.948085+00:00"}
+{"keyword": "ENS 1", "results": 52, "over_limit": false, "at": "2026-10-21T02:53:57.791152+00:00"}
+{"keyword": "ENS 2", "results": 6, "over_limit": false, "at": "2026-10-21T02:58:38.671444+00:00"}
+{"keyword": "ENS 3", "results": 14, "over_limit": false, "at": "2026-10-21T02:59:16.026137+00:00"}
+{"keyword": "ENS 4", "results": 7, "over_limit": false, "at": "2026-10-21T03:00:36.027077+00:00"}
+{"keyword": "ENS 5", "results": 0, "over_limit": false, "at": "2026-10-21T03:01:19.070839+00:00"}
+{"keyword": "ENS 6", "results": 14, "over_limit": false, "at": "2026-10-21T03:01:26.164332+00:00"}
+{"keyword": "ENS 7", "results": 6, "over_limit": false, "at": "2026-10-21T03:02:43.538878+00:00"}
+{"keyword": "ENS 8", "results": 0, "over_limit": false, "at": "2026-10-21T03:03:20.019200+00:00"}
+{"keyword": "ENS 9", "results": 0, "over_limit": false, "at": "2026-10-21T03:03:25.646929+00:00"}
+{"keyword": "FILIP", "results": 4, "over_limit": false, "at": "2026-10-21T03:03:32.739978+00:00"}
+{"keyword": "FIN", "results": 44, "over_limit": false, "at": "2026-10-21T03:03:51.562883+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T03:06:41.314617+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T07:11:33.302682+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T07:29:48.358113+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T07:59:35.501601+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T08:19:12.354180+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T10:31:49.195554+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T11:38:26.358453+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T16:15:21.989620+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T17:17:28.659279+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T17:55:04.014888+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-21T18:11:02.379346+00:00"}
+{"keyword": "FRENC", "results": 14, "over_limit": false, "at": "2026-10-21T18:11:47.503726+00:00"}
+{"keyword": "GEN S", "results": 26, "over_limit": false, "at": "2026-10-21T18:13:23.036829+00:00"}
+{"keyword": "GEOG", "results": 46, "over_limit": false, "at": "2026-10-21T18:16:17.696816+00:00"}
+{"keyword": "GEOL", "results": 27, "over_limit": false, "at": "2026-10-21T18:21:17.685059+00:00"}
+{"keyword": "GERMN", "results": 8, "over_limit": false, "at": "2026-10-21T18:25:08.916656+00:00"}
+{"keyword": "GERO", "results": 17, "over_limit": false, "at": "2026-10-21T18:26:08.478552+00:00"}
+{"keyword": "HHS", "results": 2, "over_limit": false, "at": "2026-10-21T18:27:19.185026+00:00"}
+{"keyword": "HEBRW", "results": 3, "over_limit": false, "at": "2026-10-21T18:27:48.876466+00:00"}
+{"keyword": "HIST", "results": 75, "over_limit": true, "at": "2026-10-21T18:28:13.462652+00:00"}
+{"keyword": "HIST 0", "results": 0, "over_limit": false, "at": "2026-10-21T18:28:19.046107+00:00"}
+{"keyword": "HIST 1", "results": 10, "over_limit": false, "at": "2026-10-21T18:28:27.598791+00:00"}
+{"keyword": "HIST 2", "results": 1, "over_limit": false, "at": "2026-10-21T18:29:17.869530+00:00"}
+{"keyword": "HIST 3", "results": 1, "over_limit": false, "at": "2026-10-21T18:29:23.682844+00:00"}
+{"keyword": "HIST 4", "results": 22, "over_limit": false, "at": "2026-10-21T18:29:39.288607+00:00"}
+{"keyword": "HIST 5", "results": 9, "over_limit": false, "at": "2026-10-21T18:32:16.055363+00:00"}
+{"keyword": "HIST 6", "results": 4, "over_limit": false, "at": "2026-10-21T18:33:30.013158+00:00"}
+{"keyword": "HIST 7", "results": 7, "over_limit": false, "at": "2026-10-21T18:34:07.457504+00:00"}
+{"keyword": "HIST 8", "results": 0, "over_limit": false, "at": "2026-10-21T18:35:02.465382+00:00"}
+{"keyword": "HIST 9", "results": 0, "over_limit": false, "at": "2026-10-21T18:35:08.772697+00:00"}
+{"keyword": "H SEC", "results": 11, "over_limit": false, "at": "2026-10-21T18:35:17.312704+00:00"}
+{"keyword": "HONOR", "results": 23, "over_limit": false, "at": "2026-10-21T18:36:39.415529+00:00"}
+{"keyword": "HTM", "results": 23, "over_limit": false, "at": "2026-10-21T18:39:20.485032+00:00"}
+{"keyword": "HUM", "results": 75, "over_limit": true, "at": "2026-10-21T18:42:43.521662+00:00"}
+{"keyword": "HUM 0", "results": 0, "over_limit": false, "at": "2026-10-21T18:42:51.197971+00:00"}
+{"keyword": "HUM 1", "results": 2, "over_limit": false, "at": "2026-10-21T18:42:57.346926+00:00"}
+{"keyword": "HUM 2", "results": 1, "over_limit": false, "at": "2026-10-21T18:43:19.080645+00:00"}
+{"keyword": "HUM 3", "results": 3, "over_limit": false, "at": "2026-10-21T18:43:38.623563+00:00"}
+{"keyword": "HUM 4", "results": 7, "over_limit": false, "at": "2026-10-21T18:44:08.248174+00:00"}
+{"keyword": "HUM 6", "results": 0, "over_limit": false, "at": "2026-10-21T19:14:39.462478+00:00"}
+{"keyword": "HUM 7", "results": 0, "over_limit": false, "at": "2026-10-21T19:14:46.171927+00:00"}
+{"keyword": "HUM 8", "results": 0, "over_limit": false, "at": "2026-10-21T19:14:52.376753+00:00"}
+{"keyword": "HUM 9", "results": 0, "over_limit": false, "at": "2026-10-21T19:14:57.993246+00:00"}
+{"keyword": "INT S", "results": 11, "over_limit": false, "at": "2026-10-21T19:15:06.548308+00:00"}
+{"keyword": "I B", "results": 4, "over_limit": false, "at": "2026-10-21T19:15:45.123310+00:00"}
+{"keyword": "ISCOR", "results": 8, "over_limit": false, "at": "2026-10-21T19:16:04.802379+00:00"}
+{"keyword": "ITAL", "results": 9, "over_limit": false, "at": "2026-10-21T19:17:08.609313+00:00"}
+{"keyword": "JAPAN", "results": 11, "over_limit": false, "at": "2026-10-21T19:18:19.869985+00:00"}
+{"keyword": "JS", "results": 1, "over_limit": false, "at": "2026-10-21T19:19:24.019722+00:00"}
+{"keyword": "JMS", "results": 59, "over_limit": false, "at": "2026-10-21T19:19:37.367877+00:00"}
+{"keyword": "KOR", "results": 11, "over_limit": false, "at": "2026-10-21T19:26:38.542189+00:00"}
+{"keyword": "LATAM", "results": 20, "over_limit": false, "at": "2026-10-21T19:27:37.902011+00:00"}
+{"keyword": "LEAD", "results": 58, "over_limit": false, "at": "2026-10-21T19:29:42.072855+00:00"}
+{"keyword": "LDT", "results": 7, "over_limit": false, "at": "2026-10-21T19:30:43.199755+00:00"}
+{"keyword": "LGBT", "results": 8, "over_limit": false, "at": "2026-10-21T19:31:39.398371+00:00"}
+{"keyword": "MALAS", "results": 7, "over_limit": false, "at": "2026-10-21T19:32:33.031906+00:00"}
+{"keyword": "LIB S", "results": 4, "over_limit": false, "at": "2026-10-21T19:33:31.850047+00:00"}
+{"keyword": "LING", "results": 42, "over_limit": false, "at": "2026-10-21T19:34:05.411421+00:00"}
+{"keyword": "MGT", "results": 43, "over_limit": false, "at": "2026-10-21T19:38:49.381555+00:00"}
+{"keyword": "MIS", "results": 29, "over_limit": false, "at": "2026-10-21T19:41:38.667421+00:00"}
+{"keyword": "MIS", "results": 29, "over_limit": false, "at": "2026-10-21T19:58:48.176516+00:00"}
+{"keyword": "MIS", "results": 29, "over_limit": false, "at": "2026-10-21T20:10:55.523524+00:00"}
+{"keyword": "MIS", "results": 29, "over_limit": false, "at": "2026-10-21T20:22:32.266912+00:00"}
+{"keyword": "MIS", "results": 29, "over_limit": false, "at": "2026-10-21T20:58:03.906930+00:00"}
+{"keyword": "MKTG", "results": 22, "over_limit": false, "at": "2026-10-21T21:00:17.492104+00:00"}
+{"keyword": "M S E", "results": 11, "over_limit": false, "at": "2026-10-21T21:02:37.934506+00:00"}
+{"keyword": "MATH", "results": 75, "over_limit": true, "at": "2026-10-21T21:04:17.057881+00:00"}
+{"keyword": "MATH 0", "results": 0, "over_limit": false, "at": "2026-10-21T21:04:23.785957+00:00"}
+{"keyword": "MATH 1", "results": 13, "over_limit": false, "at": "2026-10-21T21:04:31.025121+00:00"}
+{"keyword": "MATH 2", "results": 8, "over_limit": false, "at": "2026-10-21T21:05:59.304290+00:00"}
+{"keyword": "MATH 3", "results": 10, "over_limit": false, "at": "2026-10-21T21:07:00.161468+00:00"}
+{"keyword": "MATH 4", "results": 3, "over_limit": false, "at": "2026-10-21T21:08:12.183853+00:00"}
+{"keyword": "MATH 5", "results": 9, "over_limit": false, "at": "2026-10-21T21:08:35.708369+00:00"}
+{"keyword": "MATH 6", "results": 6, "over_limit": false, "at": "2026-10-21T21:09:43.228136+00:00"}
+{"keyword": "MATH 7", "results": 7, "over_limit": false, "at": "2026-10-21T21:10:23.962062+00:00"}
+{"keyword": "MATH 8", "results": 0, "over_limit": false, "at": "2026-10-21T21:11:16.070820+00:00"}
+{"keyword": "MATH 9", "results": 0, "over_limit": false, "at": "2026-10-21T21:11:22.516539+00:00"}
+{"keyword": "MTHED", "results": 2, "over_limit": false, "at": "2026-10-21T21:12:01.784976+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-21T21:14:18.279171+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-21T21:16:05.172767+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-21T21:17:13.572618+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-21T21:18:00.870340+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-22T00:03:36.434146+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-22T00:28:03.943841+00:00"}
+{"keyword": "MIL S", "results": 7, "over_limit": false, "at": "2026-10-22T00:32:53.104152+00:00"}
+{"keyword": "M BIO", "results": 4, "over_limit": false, "at": "2026-10-22T00:33:53.653464+00:00"}
+{"keyword": "MUSIC", "results": 75, "over_limit": true, "at": "2026-10-22T00:34:33.716163+00:00"}
+{"keyword": "MUSIC 0", "results": 0, "over_limit": false, "at": "2026-10-22T00:34:40.199000+00:00"}
+{"keyword": "MUSIC 1", "results": 43, "over_limit": false, "at": "2026-10-22T00:34:46.153211+00:00"}
+{"keyword": "MUSIC 2", "results": 29, "over_limit": false, "at": "2026-10-22T00:39:27.590076+00:00"}
+{"keyword": "MUSIC 3", "results": 42, "over_limit": false, "at": "2026-10-22T00:42:39.369906+00:00"}
+{"keyword": "MUSIC 4", "results": 23, "over_limit": false, "at": "2026-10-22T00:47:13.874292+00:00"}
+{"keyword": "MUSIC 5", "results": 34, "over_limit": false, "at": "2026-10-22T00:50:01.801711+00:00"}
+{"keyword": "MUSIC 6", "results": 12, "over_limit": false, "at": "2026-10-22T00:53:50.704916+00:00"}
+{"keyword": "MUSIC 7", "results": 7, "over_limit": false, "at": "2026-10-22T00:55:20.451746+00:00"}
+{"keyword": "MUSIC 8", "results": 0, "over_limit": false, "at": "2026-10-22T00:56:10.405737+00:00"}
+{"keyword": "MUSIC 9", "results": 0, "over_limit": false, "at": "2026-10-22T00:56:17.373600+00:00"}
+{"keyword": "N SCI", "results": 1, "over_limit": false, "at": "2026-10-22T00:56:24.449481+00:00"}
+{"keyword": "NAV S", "results": 5, "over_limit": false, "at": "2026-10-22T00:56:39.823394+00:00"}
+{"keyword": "NURS", "results": 47, "over_limit": false, "at": "2026-10-22T00:57:20.135582+00:00"}
+{"keyword": "OCEAN", "results": 3, "over_limit": false, "at": "2026-10-22T01:02:59.057937+00:00"}
+{"keyword": "PERS", "results": 32, "over_limit": false, "at": "2026-10-22T01:03:16.966334+00:00"}
+{"keyword": "PHIL", "results": 28, "over_limit": false, "at": "2026-10-22T01:03:36.778025+00:00"}
+{"keyword": "PHYS", "results": 75, "over_limit": true, "at": "2026-10-22T01:06:19.823200+00:00"}
+{"keyword": "PHYS 0", "results": 0, "over_limit": false, "at": "2026-10-22T01:06:25.331465+00:00"}
+{"keyword": "PHYS 1", "results": 10, "over_limit": false, "at": "2026-10-22T01:06:33.664965+00:00"}
+{"keyword": "PHYS 2", "results": 1, "over_limit": false, "at": "2026-10-22T01:07:58.973180+00:00"}
+{"keyword": "PHYS 3", "results": 3, "over_limit": false, "at": "2026-10-22T01:08:11.659726+00:00"}
+{"keyword": "PHYS 4", "results": 5, "over_limit": false, "at": "2026-10-22T01:08:37.957681+00:00"}
+{"keyword": "PHYS 5", "results": 4, "over_limit": false, "at": "2026-10-22T01:09:17.272750+00:00"}
+{"keyword": "PHYS 6", "results": 5, "over_limit": false, "at": "2026-10-22T01:09:49.045657+00:00"}
+{"keyword": "PHYS 7", "results": 4, "over_limit": false, "at": "2026-10-22T01:10:24.406055+00:00"}
+{"keyword": "PHYS 8", "results": 0, "over_limit": false, "at": "2026-10-22T01:10:52.626281+00:00"}
+{"keyword": "PHYS 9", "results": 0, "over_limit": false, "at": "2026-10-22T01:10:58.126000+00:00"}
+{"keyword": "POL S", "results": 43, "over_limit": false, "at": "2026-10-22T01:11:04.199474+00:00"}
+{"keyword": "PORT", "results": 16, "over_limit": false, "at": "2026-10-22T01:15:17.046955+00:00"}
+{"keyword": "PSFA", "results": 4, "over_limit": false, "at": "2026-10-22T01:16:05.369884+00:00"}
+{"keyword": "PSY", "results": 75, "over_limit": true, "at": "2026-10-22T01:16:34.437768+00:00"}
+{"keyword": "PSY 0", "results": 0, "over_limit": false, "at": "2026-10-22T01:16:40.155939+00:00"}
+{"keyword": "PSY 1", "results": 1, "over_limit": false, "at": "2026-10-22T01:16:48.515575+00:00"}
+{"keyword": "PSY 2", "results": 7, "over_limit": false, "at": "2026-10-22T01:17:02.338330+00:00"}
+{"keyword": "PSY 3", "results": 19, "over_limit": false, "at": "2026-10-22T01:17:51.884643+00:00"}
+{"keyword": "PSY 4", "results": 14, "over_limit": false, "at": "2026-10-22T01:19:51.460567+00:00"}
+{"keyword": "PSY 5", "results": 1, "over_limit": false, "at": "2026-10-22T01:21:25.893200+00:00"}
+{"keyword": "PSY 6", "results": 4, "over_limit": false, "at": "2026-10-22T01:21:38.331888+00:00"}
+{"keyword": "PSY 7", "results": 12, "over_limit": false, "at": "2026-10-22T01:22:08.028260+00:00"}
+{"keyword": "PSY 8", "results": 13, "over_limit": false, "at": "2026-10-22T01:23:31.752619+00:00"}
+{"keyword": "PSY 9", "results": 0, "over_limit": false, "at": "2026-10-22T01:25:05.718993+00:00"}
+{"keyword": "P A", "results": 36, "over_limit": false, "at": "2026-10-22T01:25:12.027920+00:00"}
+{"keyword": "PUB", "results": 75, "over_limit": true, "at": "2026-10-22T01:28:19.509412+00:00"}
+{"keyword": "PUB 0", "results": 0, "over_limit": false, "at": "2026-10-22T01:28:25.195001+00:00"}
+{"keyword": "PUB 1", "results": 0, "over_limit": false, "at": "2026-10-22T01:28:30.752679+00:00"}
+{"keyword": "PUB 2", "results": 0, "over_limit": false, "at": "2026-10-22T01:28:36.444319+00:00"}
+{"keyword": "PUB 3", "results": 1, "over_limit": false, "at": "2026-10-22T01:28:43.531401+00:00"}
+{"keyword": "PUB 4", "results": 0, "over_limit": false, "at": "2026-10-22T01:28:54.598617+00:00"}
+{"keyword": "PUB 5", "results": 0, "over_limit": false, "at": "2026-10-22T01:29:00.124044+00:00"}
+{"keyword": "PUB 6", "results": 0, "over_limit": false, "at": "2026-10-22T01:29:05.749760+00:00"}
+{"keyword": "PUB 7", "results": 0, "over_limit": false, "at": "2026-10-22T01:29:11.328183+00:00"}
+{"keyword": "PUB 8", "results": 0, "over_limit": false, "at": "2026-10-22T01:29:16.806635+00:00"}
+{"keyword": "PUB 9", "results": 0, "over_limit": false, "at": "2026-10-22T01:29:22.396209+00:00"}
+{"keyword": "P H", "results": 75, "over_limit": true, "at": "2026-10-22T01:29:29.065131+00:00"}
+{"keyword": "P H 0", "results": 0, "over_limit": false, "at": "2026-10-22T01:29:34.711865+00:00"}
+{"keyword": "P H 1", "results": 1, "over_limit": false, "at": "2026-10-22T01:29:41.876334+00:00"}
+{"keyword": "P H 2", "results": 2, "over_limit": false, "at": "2026-10-22T01:29:54.323802+00:00"}
+{"keyword": "P H 3", "results": 12, "over_limit": false, "at": "2026-10-22T01:30:12.207497+00:00"}
+{"keyword": "P H 4", "results": 10, "over_limit": false, "at": "2026-10-22T01:31:26.205275+00:00"}
+{"keyword": "P H 5", "results": 1, "over_limit": false, "at": "2026-10-22T01:32:29.574003+00:00"}
+{"keyword": "P H 6", "results": 23, "over_limit": false, "at": "2026-10-22T01:32:44.367570+00:00"}
+{"keyword": "P H 7", "results": 15, "over_limit": false, "at": "2026-10-22T01:35:11.802773+00:00"}
+{"keyword": "P H 8", "results": 12, "over_limit": false, "at": "2026-10-22T01:37:05.592257+00:00"}
+{"keyword": "P H 9", "results": 5, "over_limit": false, "at": "2026-10-22T01:38:43.825484+00:00"}
+{"keyword": "RTM", "results": 17, "over_limit": false, "at": "2026-10-22T01:39:21.284088+00:00"}
+{"keyword": "R A", "results": 3, "over_limit": false, "at": "2026-10-22T01:41:19.164543+00:00"}
+{"keyword": "REL S", "results": 22, "over_limit": false, "at": "2026-10-22T01:41:39.034498+00:00"}
+{"keyword": "RWS", "results": 26, "over_limit": false, "at": "2026-10-22T01:44:05.091331+00:00"}
+{"keyword": "RUSSN", "results": 6, "over_limit": false, "at": "2026-10-22T01:47:39.674168+00:00"}
+{"keyword": "SCI", "results": 75, "over_limit": true, "at": "2026-10-22T01:48:41.326326+00:00"}
+{"keyword": "SCI 0", "results": 0, "over_limit": false, "at": "2026-10-22T01:48:47.817734+00:00"}
+{"keyword": "SCI 1", "results": 1, "over_limit": false, "at": "2026-10-22T01:48:54.164301+00:00"}
+{"keyword": "SCI 2", "results": 3, "over_limit": false, "at": "2026-10-22T01:49:03.127420+00:00"}
+{"keyword": "SCI 3", "results": 1, "over_limit": false, "at": "2026-10-22T01:49:38.778379+00:00"}
+{"keyword": "SCI 4", "results": 0, "over_limit": false, "at": "2026-10-22T01:49:52.381675+00:00"}
+{"keyword": "SCI 5", "results": 1, "over_limit": false, "at": "2026-10-22T01:49:59.894380+00:00"}
+{"keyword": "SCI 6", "results": 1, "over_limit": false, "at": "2026-10-22T01:50:17.859939+00:00"}
+{"keyword": "SCI 7", "results": 0, "over_limit": false, "at": "2026-10-22T01:50:38.230599+00:00"}
+{"keyword": "SCI 8", "results": 0, "over_limit": false, "at": "2026-10-22T01:50:43.993543+00:00"}
+{"keyword": "SCI 9", "results": 0, "over_limit": false, "at": "2026-10-22T01:50:49.832666+00:00"}
+{"keyword": "SEG", "results": 1, "over_limit": false, "at": "2026-10-22T01:50:57.908943+00:00"}
+{"keyword": "SWORK", "results": 35, "over_limit": false, "at": "2026-10-22T01:51:10.908153+00:00"}
+{"keyword": "SOC", "results": 75, "over_limit": true, "at": "2026-10-22T01:56:33.892794+00:00"}
+{"keyword": "SOC 0", "results": 0, "over_limit": false, "at": "2026-10-22T01:56:39.806251+00:00"}
+{"keyword": "SOC 1", "results": 3, "over_limit": false, "at": "2026-10-22T01:57:04.795625+00:00"}
+{"keyword": "SOC 2", "results": 2, "over_limit": false, "at": "2026-10-22T01:57:45.324680+00:00"}
+{"keyword": "SOC 3", "results": 6, "over_limit": false, "at": "2026-10-22T01:58:21.768956+00:00"}
+{"keyword": "SOC 4", "results": 23, "over_limit": false, "at": "2026-10-22T01:59:33.337663+00:00"}
+{"keyword": "SOC 5", "results": 2, "over_limit": false, "at": "2026-10-22T02:02:37.211343+00:00"}
+{"keyword": "SOC 6", "results": 3, "over_limit": false, "at": "2026-10-22T02:02:59.134589+00:00"}
+{"keyword": "SOC 7", "results": 6, "over_limit": false, "at": "2026-10-22T02:03:34.046911+00:00"}
+{"keyword": "SOC 8", "results": 0, "over_limit": false, "at": "2026-10-22T02:04:17.649240+00:00"}
+{"keyword": "SOC 9", "results": 0, "over_limit": false, "at": "2026-10-22T02:04:23.682930+00:00"}
+{"keyword": "SPAN", "results": 36, "over_limit": false, "at": "2026-10-22T02:04:29.635945+00:00"}
+{"keyword": "SPED", "results": 25, "over_limit": false, "at": "2026-10-22T02:09:51.619332+00:00"}
+{"keyword": "SLHS", "results": 39, "over_limit": false, "at": "2026-10-22T02:13:36.424536+00:00"}
+{"keyword": "STAT", "results": 75, "over_limit": true, "at": "2026-10-22T02:19:23.127620+00:00"}
+{"keyword": "STAT 0", "results": 0, "over_limit": false, "at": "2026-10-22T02:19:31.636007+00:00"}
+{"keyword": "STAT 1", "results": 3, "over_limit": false, "at": "2026-10-22T02:19:58.262539+00:00"}
+{"keyword": "STAT 2", "results": 3, "over_limit": false, "at": "2026-10-22T02:20:40.291908+00:00"}
+{"keyword": "STAT 3", "results": 2, "over_limit": false, "at": "2026-10-22T02:21:04.877446+00:00"}
+{"keyword": "STAT 4", "results": 2, "over_limit": false, "at": "2026-10-22T02:21:28.409762+00:00"}
+{"keyword": "STAT 5", "results": 6, "over_limit": false, "at": "2026-10-22T02:21:50.518645+00:00"}
+{"keyword": "STAT 6", "results": 3, "over_limit": false, "at": "2026-10-22T02:23:21.366635+00:00"}
+{"keyword": "STAT 7", "results": 6, "over_limit": false, "at": "2026-10-22T02:24:03.426480+00:00"}
+{"keyword": "STAT 8", "results": 0, "over_limit": false, "at": "2026-10-22T02:24:50.605582+00:00"}
+{"keyword": "STAT 9", "results": 0, "over_limit": false, "at": "2026-10-22T02:24:56.437391+00:00"}
+{"keyword": "SUSTN", "results": 7, "over_limit": false, "at": "2026-10-22T02:25:03.555538+00:00"}
+{"keyword": "TE", "results": 75, "over_limit": true, "at": "2026-10-22T02:25:53.363311+00:00"}
+{"keyword": "TE 0", "results": 0, "over_limit": false, "at": "2026-10-22T02:25:59.091798+00:00"}
+{"keyword": "TE 1", "results": 1, "over_limit": false, "at": "2026-10-22T02:26:07.354748+00:00"}
+{"keyword": "TE 2", "results": 3, "over_limit": false, "at": "2026-10-22T02:26:21.592237+00:00"}
+{"keyword": "TE 3", "results": 2, "over_limit": false, "at": "2026-10-22T02:26:48.886148+00:00"}
+{"keyword": "TE 4", "results": 2, "over_limit": false, "at": "2026-10-22T02:27:07.726013+00:00"}
+{"keyword": "TE 5", "results": 0, "over_limit": false, "at": "2026-10-22T02:27:24.764063+00:00"}
+{"keyword": "TE 6", "results": 6, "over_limit": false, "at": "2026-10-22T02:27:31.992946+00:00"}
+{"keyword": "TE 7", "results": 3, "over_limit": false, "at": "2026-10-22T02:28:16.097598+00:00"}
+{"keyword": "TE 8", "results": 0, "over_limit": false, "at": "2026-10-22T02:29:04.776603+00:00"}
+{"keyword": "TE 9", "results": 31, "over_limit": false, "at": "2026-10-22T02:29:31.940471+00:00"}
+{"keyword": "TFM", "results": 47, "over_limit": false, "at": "2026-10-22T02:34:38.960109+00:00"}
+{"keyword": "TFM", "results": 47, "over_limit": false, "at": "2026-10-22T05:33:51.528968+00:00"}
+{"keyword": "THEA", "results": 75, "over_limit": true, "at": "2026-10-22T05:34:48.166248+00:00"}
+{"keyword": "THEA 0", "results": 0, "over_limit": false, "at": "2026-10-22T05:34:53.776091+00:00"}
+{"keyword": "THEA 1", "results": 5, "over_limit": false, "at": "2026-10-22T05:35:01.352125+00:00"}
+{"keyword": "THEA 2", "results": 4, "over_limit": false, "at": "2026-10-22T05:35:43.331357+00:00"}
+{"keyword": "THEA 3", "results": 12, "over_limit": false, "at": "2026-10-22T05:36:18.052844+00:00"}
+{"keyword": "THEA 4", "results": 20, "over_limit": false, "at": "2026-10-22T05:37:42.355925+00:00"}
+{"keyword": "THEA 5", "results": 18, "over_limit": false, "at": "2026-10-22T05:40:18.701100+00:00"}
+{"keyword": "THEA 6", "results": 8, "over_limit": false, "at": "2026-10-22T05:42:36.881238+00:00"}
+{"keyword": "THEA 7", "results": 7, "over_limit": false, "at": "2026-10-22T05:43:41.233361+00:00"}
+{"keyword": "THEA 8", "results": 0, "over_limit": false, "at": "2026-10-22T05:44:39.238812+00:00"}
+{"keyword": "THEA 9", "results": 0, "over_limit": false, "at": "2026-10-22T05:44:46.826341+00:00"}
+{"keyword": "WGSS", "results": 24, "over_limit": false, "at": "2026-10-22T05:44:54.586471+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-22T12:20:07.707448+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-22T15:51:36.182037+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-22T15:52:46.126143+00:00"}
+{"keyword": "FN", "results": 23, "over_limit": false, "at": "2026-10-22T15:53:08.455497+00:00"}
+{"keyword": "HUM", "results": 75, "over_limit": true, "at": "2026-10-22T15:53:29.546375+00:00"}
+{"keyword": "HUM 0", "results": 0, "over_limit": false, "at": "2026-10-22T15:53:35.179248+00:00"}
+{"keyword": "HUM 1", "results": 2, "over_limit": false, "at": "2026-10-22T15:53:42.373247+00:00"}
+{"keyword": "HUM 2", "results": 1, "over_limit": false, "at": "2026-10-22T15:53:49.648577+00:00"}
+{"keyword": "HUM 3", "results": 3, "over_limit": false, "at": "2026-10-22T15:53:58.451396+00:00"}
+{"keyword": "HUM 4", "results": 7, "over_limit": false, "at": "2026-10-22T15:54:05.590989+00:00"}
+{"keyword": "HUM 6", "results": 0, "over_limit": false, "at": "2026-10-22T16:02:25.368271+00:00"}
+{"keyword": "HUM 7", "results": 0, "over_limit": false, "at": "2026-10-22T16:02:30.927969+00:00"}
+{"keyword": "HUM 8", "results": 0, "over_limit": false, "at": "2026-10-22T16:02:36.466816+00:00"}
+{"keyword": "HUM 9", "results": 0, "over_limit": false, "at": "2026-10-22T16:02:42.032995+00:00"}
+{"keyword": "M E", "results": 53, "over_limit": false, "at": "2026-10-22T16:02:48.094058+00:00"}
+{"keyword": "CJ", "results": 27, "over_limit": false, "at": "2026-10-22T16:04:28.239257+00:00"}

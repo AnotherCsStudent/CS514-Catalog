@@ -47,6 +47,9 @@ USER_AGENT = (
 )
 RESULT_LIMIT_TEXT = "exceeded a limit"
 OPTIONS_MARKER = "Select a class option"
+# Hard limits so a browser that hangs after a network drop can't stall the run.
+SEARCH_TIMEOUT = 240
+COURSE_TIMEOUT = 300
 
 
 def log(message):
@@ -61,7 +64,8 @@ def course_key(url):
 
 
 class Scraper:
-    def __init__(self, page, args):
+    def __init__(self, browser, page, args):
+        self.browser = browser
         self.page = page
         self.args = args
         self.out = Path(args.out)
@@ -70,6 +74,15 @@ class Scraper:
         self.fetched = 0
 
     # ---------- helpers ----------
+
+    async def reset_page(self):
+        """Replace a page that stopped responding."""
+        log("  ! resetting browser page")
+        try:
+            await asyncio.wait_for(self.page.close(), 10)
+        except Exception:
+            pass
+        self.page = await self.browser.new_page(user_agent=USER_AGENT)
 
     async def pause(self):
         await asyncio.sleep(self.args.delay)
@@ -117,10 +130,15 @@ class Scraper:
         """Search with retries, backing off so brief network drops don't end the run."""
         for attempt in range(attempts):
             try:
-                return await self._search_once(keyword)
+                return await asyncio.wait_for(self._search_once(keyword), SEARCH_TIMEOUT)
             except Exception as error:
+                if isinstance(error, asyncio.TimeoutError):
+                    error = RuntimeError(f"search timed out after {SEARCH_TIMEOUT}s")
+                    await self.reset_page()
                 if attempt == attempts - 1:
-                    raise
+                    log(f"  ! search {keyword!r} gave up: {str(error).splitlines()[0][:120]}")
+                    self.record("problems.jsonl", {"keyword": keyword, "problem": f"search failed: {error}"})
+                    return [], False
                 wait = 15 * 2 ** attempt
                 log(f"  ! search {keyword!r} failed ({str(error).splitlines()[0][:120]}); retrying in {wait}s")
                 await asyncio.sleep(wait)
@@ -171,6 +189,10 @@ class Scraper:
 
         over_limit = RESULT_LIMIT_TEXT in text
         no_results = not results
+        # A dropped connection can leave a blank results page; only trust an
+        # empty result when the page says so.
+        if no_results and not over_limit and not re.search(r"No results|No Courses available|\b0 Courses?\b", text):
+            raise RuntimeError("search results page incomplete")
         self.record("searches.jsonl", {
             "keyword": keyword,
             "results": len(results),
@@ -178,8 +200,6 @@ class Scraper:
             "at": datetime.now(timezone.utc).isoformat(),
         })
         await self.pause()
-        if no_results and not over_limit and "No results" not in text and "0 Course" not in text:
-            self.record("problems.jsonl", {"keyword": keyword, "problem": "no result cards parsed"})
         return results, over_limit
 
     # ---------- course pages ----------
@@ -258,7 +278,11 @@ class Scraper:
         while pending:
             result = pending[0]
             try:
-                course = await self.fetch_course(result, subject)
+                try:
+                    course = await asyncio.wait_for(self.fetch_course(result, subject), COURSE_TIMEOUT)
+                except asyncio.TimeoutError:
+                    await self.reset_page()
+                    raise RuntimeError(f"course page timed out after {COURSE_TIMEOUT}s")
                 pending.pop(0)
                 log(f"  {course['code'] or result['code']}: {len(course['options'])} options ({self.fetched} fetched)")
                 if self.args.max_courses and self.fetched >= self.args.max_courses:
@@ -322,7 +346,7 @@ async def main():
         browser = await playwright.chromium.launch()
         page = await browser.new_page(user_agent=USER_AGENT)
         try:
-            await Scraper(page, args).run()
+            await Scraper(browser, page, args).run()
         except SystemExit:
             log("stopped at --max-courses")
         finally:

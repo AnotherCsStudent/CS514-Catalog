@@ -72,6 +72,9 @@ function SectionTable({ code, inSchedule, selectedId }) {
               <tr key={section.id} className={selected ? "selected" : ""}>
                 <td>{section.section}</td>
                 <td>
+                  {section.topic && (
+                    <strong className="block">{section.topic}</strong>
+                  )}
                   {section.classes.map((entry) => (
                     <span key={entry.classNbr} className="block">
                       {entry.component} #{entry.classNbr}

@@ -49,5 +49,6 @@ export function sectionsOverlap(a, b) {
 
 export function sectionLabel(section) {
   const seats = section.seatsOpen > 0 ? `${section.seatsOpen} open` : section.status;
-  return `#${section.classNumbers.join("+")} · ${formatMeeting(section)} · ${seats}`;
+  const topic = section.topic ? `${section.topic} · ` : "";
+  return `${topic}#${section.classNumbers.join("+")} · ${formatMeeting(section)} · ${seats}`;
 }

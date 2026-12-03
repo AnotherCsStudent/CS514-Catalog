@@ -54,7 +54,7 @@ def build_class(entry):
     }
 
 
-def build_course(raw):
+def build_options(raw):
     unit_min, unit_max = units_range(raw["units"])
     options = []
     for option in raw["options"]:
@@ -65,18 +65,47 @@ def build_course(raw):
             "status": option["status"],
             "session": option["session"],
             "modality": modality(option["classes"]),
+            "topic": raw["title"] or raw["short_title"],
+            "unitsMin": unit_min,
+            "unitsMax": unit_max,
             "classes": classes,
         })
+    return options
+
+
+def build_course(records):
+    """Merge every record that shares a course code.
+
+    Topics and variable-content courses (e.g. ENS 122 Sailing / Surfing, HONOR
+    313 seminars) are separate SDSU course ids with one code; each option keeps
+    its own topic title and units.
+    """
+    records = sorted(records, key=lambda raw: -len(raw["options"]))
+    main = records[0]
+    options, seen = [], set()
+    for raw in records:
+        for option in build_options(raw):
+            if option["id"] not in seen:
+                seen.add(option["id"])
+                options.append(option)
+
+    titles = {option["topic"] for option in options}
+    if len(titles) == 1:
+        for option in options:
+            del option["topic"]
+    for number, option in enumerate(options, start=1):
+        option["option"] = str(number)
+
     return {
-        "code": raw["code"] or raw["search_code"],
-        "subject": raw["subject"],
-        "title": raw["title"] or raw["short_title"],
-        "description": raw["description"],
-        "unitsMin": unit_min,
-        "unitsMax": unit_max,
-        "career": raw["career"],
-        "components": raw["components"],
-        "grading": raw["grading"],
+        "code": main["code"] or main["search_code"],
+        "subject": main["subject"],
+        "title": titles.pop() if len(titles) == 1 else "Topics vary by section",
+        "description": main["description"],
+        "unitsMin": min(option["unitsMin"] for option in options),
+        "unitsMax": max(option["unitsMax"] for option in options),
+        "career": main["career"],
+        "components": main["components"],
+        "grading": main["grading"],
         "options": options,
     }
 
@@ -92,15 +121,15 @@ def main():
     raws = [json.loads(path.read_text()) for path in sorted((src / "courses").glob("*.json"))]
     subjects = json.loads((src / "subjects.json").read_text())
 
-    # The same course can be found under several keys (e.g. cross-listings);
-    # keep one entry per course code, preferring the one with more options.
+    # One code can come from several course ids: cross-listed offerings of the
+    # same classes, or topics courses with different classes per id.
     by_code = {}
     for raw in raws:
-        course = build_course(raw)
-        current = by_code.get(course["code"])
-        if not current or len(course["options"]) > len(current["options"]):
-            by_code[course["code"]] = course
-    courses = sorted(by_code.values(), key=lambda c: (c["subject"], c["code"]))
+        by_code.setdefault(raw["code"] or raw["search_code"], []).append(raw)
+    courses = sorted(
+        (build_course(records) for records in by_code.values()),
+        key=lambda c: (c["subject"], c["code"]),
+    )
 
     dates = Counter(
         (c["startDate"], c["endDate"])

@@ -1,5 +1,5 @@
 import { courseByCode } from "../data/courses";
-import { sectionsByCourse } from "../data/sections";
+import { sectionById, sectionsByCourse } from "../data/sections";
 
 export const STORAGE_KEY = "cs-course-planner:v1";
 export const DEFAULT_UNIT_LIMIT = 18;
@@ -97,8 +97,16 @@ export function plannerReducer(state, action) {
         items: schedule.items.filter((item) => item.code !== action.code),
       }));
 
-    case "setSection":
-      return updateItem(state, action.code, { sectionId: action.sectionId });
+    case "setSection": {
+      // Topics options can carry their own units (e.g. a 1- or 3-unit internship).
+      const section = sectionById[action.sectionId];
+      return updateItem(state, action.code, {
+        sectionId: action.sectionId,
+        ...(section && section.unitsMin === section.unitsMax
+          ? { units: section.unitsMin }
+          : {}),
+      });
+    }
 
     case "setUnits":
       return updateItem(state, action.code, { units: action.units });

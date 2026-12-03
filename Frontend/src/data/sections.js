@@ -29,6 +29,10 @@ function toSection(course, option) {
     id: `${course.code}#${option.id}`,
     courseCode: course.code,
     section: option.option,
+    // Set for topics courses, where each option can be a different class.
+    topic: option.topic ?? null,
+    unitsMin: option.unitsMin,
+    unitsMax: option.unitsMax,
     status: option.status,
     modality: option.modality,
     classes,

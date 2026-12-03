@@ -1,0 +1,14 @@
+{"keyword": "CLASS 5", "problem": "no result cards parsed"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"key": "029540_1_UGRD", "code": "CJ 540", "problem": "failed: Page.goto: net::ERR_NETWORK_CHANGED at https://cmsweb.cms.sdsu.edu/psc/CSDPRD/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CS_WRAP_FL.GBL?Page=SSR_CS_WRAP_FL&Action=U&CRSE_ID=029540&CRSE_OFFER_NBR=1&STRM=2273&INSTITUTION=SDCMP&ACAD_CAREER=UGRD&CLASS_NBR=3589&SEC=04&pts_Portal=EMPLOYEE&pts_PortalHostNode=SA&pts_Market=GBL\nCall log:\n  - navigating to \"https://cmsweb.cms.sdsu.edu/psc/CSDPRD/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CS_WRAP_FL.GBL?Page=SSR_CS_WRAP_FL&Action=U&CRSE_ID=029540&CRSE_OFFER_NBR=1&STRM=2273&INSTITUTION=SDCMP&ACAD_CAREER=UGRD&CLASS_NBR=3589&SEC=04&pts_Portal=EMPLOYEE&pts_PortalHostNode=SA&pts_Market=GBL\", waiting until \"networkidle\"\n"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"keyword": "CJ", "problem": "no result cards parsed"}
+{"key": "032590_1_UGRD", "code": "FN 408", "problem": "failed: Page.goto: net::ERR_NETWORK_CHANGED at https://cmsweb.cms.sdsu.edu/psc/CSDPRD/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CS_WRAP_FL.GBL?Page=SSR_CS_WRAP_FL&Action=U&CRSE_ID=032590&CRSE_OFFER_NBR=1&STRM=2273&INSTITUTION=SDCMP&ACAD_CAREER=UGRD&CLASS_NBR=11079&SEC=01&pts_Portal=EMPLOYEE&pts_PortalHostNode=SA&pts_Market=GBL\nCall log:\n  - navigating to \"https://cmsweb.cms.sdsu.edu/psc/CSDPRD/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CS_WRAP_FL.GBL?Page=SSR_CS_WRAP_FL&Action=U&CRSE_ID=032590&CRSE_OFFER_NBR=1&STRM=2273&INSTITUTION=SDCMP&ACAD_CAREER=UGRD&CLASS_NBR=11079&SEC=01&pts_Portal=EMPLOYEE&pts_PortalHostNode=SA&pts_Market=GBL\", waiting until \"networkidle\"\n"}
+{"key": "041818_1_GRAD", "code": "FN 604", "problem": "failed: course page did not load"}
+{"keyword": "HUM 5", "problem": "search failed: Page.goto: net::ERR_NETWORK_CHANGED at https://cmsweb.cms.sdsu.edu/psc/CSDPRD/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CLSRCH_MAIN_FL.GBL\nCall log:\n  - navigating to \"https://cmsweb.cms.sdsu.edu/psc/CSDPRD/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_CLSRCH_MAIN_FL.GBL\", waiting until \"networkidle\"\n"}
+{"key": "036744_1_UGRD", "code": "M E 202", "problem": "failed: course page did not load"}
+{"key": "038000_1_UGRD", "code": "M E 452", "problem": "options 4 vs expected 3"}
