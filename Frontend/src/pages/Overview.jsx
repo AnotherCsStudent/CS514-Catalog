@@ -6,9 +6,10 @@ export default function Overview() {
       <div className="card">
         <h2>What is this project?</h2>
         <p>
-          A course planner for SDSU students. Browse every course offered
-          next semester, check eligibility for CS curriculum courses, and
-          build a conflict-free schedule.
+          A course planner for SDSU students in every major. Search the
+          whole SDSU catalog, see which courses are offered next semester,
+          read their descriptions and prerequisites, and build a
+          conflict-free schedule.
         </p>
       </div>
 
@@ -16,15 +17,20 @@ export default function Overview() {
         <h2>How to plan your semester</h2>
         <ol className="steps">
           <li>
-            Open <strong>My Courses</strong> and check off the courses you have
-            completed. Add courses from other departments (such as MATH 141)
-            by code.
+            Open <strong>My Courses</strong> and add the courses you have
+            completed, in any subject, by code or title. Computer Science
+            majors can also check them off on the major requirements
+            checklist.
           </li>
           <li>
-            On <strong>Find Courses</strong>, search by code or title and
-            filter by subject, CS requirement, level, or “Only courses I can
-            take”. Use
+            On <strong>Find Courses</strong>, search by code, title, or
+            subject and filter by subject, major requirement, level, or “Only
+            courses I can take”. Use
             “Time & day filters” to limit days, times, format, or open seats.
+          </li>
+          <li>
+            Use <strong>All Courses</strong> to browse the full catalog,
+            including courses that are not offered next semester.
           </li>
           <li>
             Select “Add to schedule”. Open “Details, prerequisites &
@@ -58,9 +64,11 @@ export default function Overview() {
             registering.
           </li>
           <li>
-            Prerequisites are only checked for CS curriculum courses, based on
-            our reading of the catalog text. Grades, GPA, instructor consent,
-            and graduate standing are not checked. Always confirm with the
+            Prerequisites are checked automatically only for the Computer
+            Science major’s courses, based on our reading of the catalog
+            text. For every other course, read the catalog’s prerequisite
+            text shown on the course. Grades, GPA, instructor consent, and
+            graduate standing are not checked. Always confirm with the
             official catalog.
           </li>
           <li>
@@ -68,8 +76,11 @@ export default function Overview() {
             There are no accounts yet.
           </li>
           <li>
-            The catalog only includes the records we have scraped so far and
-            is not a complete list of graduation requirements.
+            Course descriptions and prerequisites come from our copy of the
+            SDSU catalog; a few catalog pages could not be read and show a
+            title only. Major requirement lists exist only for Computer
+            Science so far, and they are not a complete list of graduation
+            requirements.
           </li>
         </ul>
       </div>

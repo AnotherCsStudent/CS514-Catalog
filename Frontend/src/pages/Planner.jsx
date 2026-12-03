@@ -1,6 +1,14 @@
 import { useState } from "react";
-import { useSearchParams } from "react-router-dom";
-import { courses, requirementGroups, subjects } from "../data/courses";
+import { Link, useSearchParams } from "react-router-dom";
+import {
+  LEVELS,
+  courses,
+  matchesQuery,
+  offeredCourses,
+  programs,
+  requirementKey,
+  subjects,
+} from "../data/courses";
 import { TERM, sectionsByCourse } from "../data/sections";
 import { usePlanner } from "../state/PlannerContext";
 import { totalUnits } from "../lib/schedule";
@@ -8,13 +16,7 @@ import { canTake } from "../lib/prereqs";
 import { DAY_NAMES, WEEKDAYS, formatTime, parseDays } from "../lib/time";
 import CourseCard from "../components/CourseCard";
 import SchedulePanel from "../components/SchedulePanel";
-
-const LEVELS = {
-  lower: "Lower division (100–299)",
-  upper: "Upper division (300–499)",
-  500: "500-level",
-  grad: "Graduate (600+)",
-};
+import SubjectSelect from "../components/SubjectSelect";
 
 const PAGE_SIZE = 40;
 
@@ -35,7 +37,7 @@ function useFilters() {
   const filters = {
     q: params.get("q") ?? "",
     subject: params.get("subject") ?? "",
-    group: params.get("group") ?? "",
+    req: params.get("req") ?? "",
     level: params.get("level") ?? "",
     eligible: params.has("eligible"),
     hideDone: params.has("hideDone"),
@@ -192,6 +194,14 @@ export default function Planner() {
 
   const query = filters.q.trim().toLowerCase();
   const filterKey = JSON.stringify(filters);
+  // Courses with sections this term; the whole catalog if the schedule failed
+  // to load.
+  const termOnly = offeredCourses.length > 0;
+  const pool = termOnly ? offeredCourses : courses;
+  const subjectOptions = termOnly
+    ? subjects.filter((subject) => subject.offered)
+    : subjects;
+  const catalogLink = `/catalog${filters.q ? `?q=${encodeURIComponent(filters.q)}` : ""}`;
   const shown = paging.filters === filterKey ? paging.count : PAGE_SIZE;
 
   function sectionMatches(section) {
@@ -211,16 +221,19 @@ export default function Planner() {
     return true;
   }
 
-  const results = courses
+  const results = pool
     .filter((course) => {
       const code = course.course_code;
+      if (!matchesQuery(course, query)) return false;
+      if (filters.subject && course.subject !== filters.subject) return false;
+      // req is a program name or one of its requirement groups.
       if (
-        query &&
-        !`${code} ${course.course_title}`.toLowerCase().includes(query)
+        filters.req &&
+        !course.requirements.some(
+          (req) => req.program === filters.req || requirementKey(req) === filters.req
+        )
       )
         return false;
-      if (filters.subject && course.subject !== filters.subject) return false;
-      if (filters.group && course.group !== filters.group) return false;
       if (filters.level && course.level !== filters.level) return false;
       if (filters.hideDone && completed.has(code)) return false;
       if (filters.hideAdded && planned.has(code)) return false;
@@ -249,8 +262,10 @@ export default function Planner() {
           </p>
           <h1>Find courses</h1>
           <p className="lede">
-            Search every SDSU course offered this term, then add courses and
-            pick sections to build next semester’s schedule.
+            {termOnly
+              ? `Search every SDSU course offered in ${TERM.name}, across all ${subjectOptions.length} subjects,`
+              : "Search the SDSU catalog,"}{" "}
+            then add courses and pick sections to build your schedule.
           </p>
         </div>
 
@@ -260,41 +275,42 @@ export default function Planner() {
               <span className="sr-only">Search courses</span>
               <input
                 type="search"
-                placeholder="Search by code or title, e.g. CS 210 or Data Structures"
+                placeholder="Search by code, title or subject, e.g. BIOL 100, Calculus or Psychology"
                 value={filters.q}
                 onChange={(event) => set("q", event.target.value)}
               />
             </label>
 
-            <label>
-              <span className="sr-only">Subject</span>
-              <select
-                value={filters.subject}
-                onChange={(event) => set("subject", event.target.value)}
-              >
-                <option value="">All subjects</option>
-                {subjects.map((subject) => (
-                  <option key={subject.code} value={subject.code}>
-                    {subject.code} – {subject.name}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <SubjectSelect
+              value={filters.subject}
+              onChange={(value) => set("subject", value)}
+              options={subjectOptions}
+            />
 
-            <label>
-              <span className="sr-only">CS major requirement</span>
-              <select
-                value={filters.group}
-                onChange={(event) => set("group", event.target.value)}
-              >
-                <option value="">Any CS requirement</option>
-                {requirementGroups.map((group) => (
-                  <option key={group} value={group}>
-                    {group}
-                  </option>
-                ))}
-              </select>
-            </label>
+            {programs.length > 0 && (
+              <label>
+                <span className="sr-only">Major requirement</span>
+                <select
+                  value={filters.req}
+                  onChange={(event) => set("req", event.target.value)}
+                >
+                  <option value="">Any major requirement</option>
+                  {programs.map((program) => (
+                    <optgroup key={program.name} label={program.name}>
+                      <option value={program.name}>Any requirement</option>
+                      {program.groups.map((group) => (
+                        <option
+                          key={group}
+                          value={requirementKey({ program: program.name, group })}
+                        >
+                          {group}
+                        </option>
+                      ))}
+                    </optgroup>
+                  ))}
+                </select>
+              </label>
+            )}
 
             <label>
               <span className="sr-only">Level</span>
@@ -362,7 +378,8 @@ export default function Planner() {
         </div>
 
         <p className="result-count" role="status">
-          Showing {results.length} of {courses.length} courses
+          Showing {results.length.toLocaleString()} of{" "}
+          {pool.length.toLocaleString()} courses
           {filters.eligible && completed.size === 0 && (
             <span className="muted">
               {" "}· tip: mark courses you’ve finished on My Courses to see
@@ -374,7 +391,15 @@ export default function Planner() {
         {results.length === 0 ? (
           <div className="card empty-state">
             <h2>No courses found</h2>
-            <p>Try another search or clear your filters.</p>
+            <p>
+              Try another search or clear your filters.
+              {termOnly && (
+                <>
+                  {" "}Courses not offered this term are in{" "}
+                  <Link to={catalogLink}>All Courses</Link>.
+                </>
+              )}
+            </p>
           </div>
         ) : (
           <>

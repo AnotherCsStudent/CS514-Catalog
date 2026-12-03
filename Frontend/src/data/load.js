@@ -1,6 +1,6 @@
 import initSqlJs from "sql.js";
 import sqlWasmUrl from "sql.js/dist/sql-wasm.wasm?url";
-import { initCourses, initCurriculum } from "./courses";
+import { initCatalog, initCourses } from "./courses";
 import { initSections } from "./sections";
 
 export const SCHEDULE_URL = "/data/schedule-2273.json";
@@ -14,20 +14,32 @@ const EMPTY = {
 
 // Column names are aliased to the CSV's snake_case names that the rest of the
 // app uses.
-const CURRICULUM_QUERY = `
+const CATALOG_QUERY = `
   SELECT c.courseCode         AS course_code,
          c.courseTitle        AS course_title,
          c.courseDescription  AS description,
-         COALESCE(p.prereq, '') AS prerequisites,
+         COALESCE((SELECT group_concat(p.prereq, ' ')
+                   FROM CoursePrereq p
+                   WHERE p.courseCode = c.courseCode), '') AS prerequisites,
          c.units              AS units,
-         c.curriculumSection  AS curriculum_section,
          c.catalogUrl         AS catalog_url
-  FROM Courses c
-  LEFT JOIN CoursePrereq p ON p.courseCode = c.courseCode
-  ORDER BY c.rowid`;
+  FROM Courses c`;
+
+const REQUIREMENTS_QUERY = `
+  SELECT program, courseCode AS course_code, requirement
+  FROM ProgramRequirement
+  ORDER BY rowid`;
+
+function queryAll(db, sql) {
+  const statement = db.prepare(sql);
+  const rows = [];
+  while (statement.step()) rows.push(statement.getAsObject());
+  statement.free();
+  return rows;
+}
 
 // Download the SQLite database and query it in the browser with sql.js.
-async function loadCurriculum() {
+async function loadCatalog() {
   const [SQL, response] = await Promise.all([
     initSqlJs({ locateFile: () => sqlWasmUrl }),
     fetch(DATABASE_URL),
@@ -35,11 +47,10 @@ async function loadCurriculum() {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const db = new SQL.Database(new Uint8Array(await response.arrayBuffer()));
   try {
-    const statement = db.prepare(CURRICULUM_QUERY);
-    const rows = [];
-    while (statement.step()) rows.push(statement.getAsObject());
-    statement.free();
-    return rows;
+    return {
+      courses: queryAll(db, CATALOG_QUERY),
+      requirements: queryAll(db, REQUIREMENTS_QUERY),
+    };
   } finally {
     db.close();
   }
@@ -51,22 +62,22 @@ async function loadDataset() {
   return response.json();
 }
 
-// Load the course database and the scraped class schedule. On failure of
-// either, the app still runs with whatever loaded, and the errors are returned
-// for display.
+// Load the course catalog database and the scraped class schedule. On failure
+// of either, the app still runs with whatever loaded, and the errors are
+// returned for display.
 export async function loadSchedule() {
-  const [curriculumResult, datasetResult] = await Promise.allSettled([
-    loadCurriculum(),
+  const [catalogResult, datasetResult] = await Promise.allSettled([
+    loadCatalog(),
     loadDataset(),
   ]);
 
-  let curriculumError = null;
-  if (curriculumResult.status === "fulfilled") {
-    initCurriculum(curriculumResult.value);
+  let catalogError = null;
+  if (catalogResult.status === "fulfilled") {
+    initCatalog(catalogResult.value);
   } else {
-    console.error("Could not load course database:", curriculumResult.reason);
-    curriculumError = curriculumResult.reason;
-    initCurriculum([]);
+    console.error("Could not load course database:", catalogResult.reason);
+    catalogError = catalogResult.reason;
+    initCatalog({ courses: [], requirements: [] });
   }
 
   let error = null;
@@ -80,5 +91,5 @@ export async function loadSchedule() {
 
   initCourses(dataset);
   initSections(dataset);
-  return { error, curriculumError };
+  return { error, catalogError };
 }

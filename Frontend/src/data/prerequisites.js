@@ -1,5 +1,6 @@
 // Hand-structured version of the free-text `prerequisites` column in
-// sdsu_cs_curriculum.csv. Each course lists `all` requirement groups that must
+// sdsu_cs_curriculum.csv (the Computer Science major's courses); every other
+// course only has the catalog's text, with status "unknown". Each course lists `all` requirement groups that must
 // each be satisfied; a group is satisfied by completing any course in
 // `anyOf` (or, when `concurrent` is true, by also taking it this semester).
 // `notes` are conditions the app cannot check (consent, GPA, ...).

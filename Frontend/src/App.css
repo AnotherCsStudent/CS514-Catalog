@@ -1274,6 +1274,10 @@ form.schedule-switcher {
   max-width: 420px;
 }
 
+.section-head {
+  margin-top: 28px;
+}
+
 .progress-groups {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));

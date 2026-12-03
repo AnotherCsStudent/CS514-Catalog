@@ -30,7 +30,7 @@ export default function About() {
         <h2>Value for students</h2>
         <ul>
           <p>Find course descriptions and prerequisites quickly.</p>
-          <p>Browse courses by curriculum section.</p>
+          <p>Browse every SDSU course by subject, level, or major requirement.</p>
           <p>
             Understand course dependencies before planning future
             semesters.

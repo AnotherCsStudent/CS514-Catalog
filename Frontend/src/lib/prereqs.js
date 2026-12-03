@@ -7,7 +7,8 @@ import { prerequisites } from "../data/prerequisites";
  *  - "coreq":   only concurrent requirements remain (add them this semester)
  *  - "missing": at least one requirement group is unsatisfied
  *  - "review":  only uncheckable conditions (consent, incomplete data)
- *  - "unknown": course is outside the CS curriculum we have prerequisites for
+ *  - "unknown": no structured prerequisites for this course (only the
+ *               catalog's text, see prerequisiteText)
  */
 export function evaluatePrereqs(code, completed, planned = new Set()) {
   const rule = prerequisites[code];
@@ -30,6 +31,13 @@ export function evaluatePrereqs(code, completed, planned = new Set()) {
   else status = missing.every((group) => group.concurrent) ? "coreq" : "missing";
 
   return { status, missing, notes, alternative: rule.alternative ?? null };
+}
+
+// The catalog's prerequisite text for a course from data/courses.js.
+export function prerequisiteText(course) {
+  if (course.prerequisites) return course.prerequisites;
+  if (course.prerequisites === "") return "None listed in the SDSU catalog.";
+  return "We don’t have this course’s catalog entry. Check the SDSU catalog.";
 }
 
 export function describeGroup(group) {

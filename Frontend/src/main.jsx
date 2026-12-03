@@ -10,13 +10,13 @@ const root = createRoot(document.getElementById('root'))
 root.render(<p className="app-loading">Loading class schedule…</p>)
 
 // Course data must be loaded before the planner state (which reads it) starts.
-const { error, curriculumError } = await loadSchedule()
+const { error, catalogError } = await loadSchedule()
 
 root.render(
   <StrictMode>
     <BrowserRouter>
       <PlannerProvider>
-        <App loadError={error} curriculumError={curriculumError} />
+        <App loadError={error} catalogError={catalogError} />
       </PlannerProvider>
     </BrowserRouter>
   </StrictMode>,

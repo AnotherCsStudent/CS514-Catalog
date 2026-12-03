@@ -29,10 +29,10 @@ export default function Navbar() {
     <header className="site-header">
       <div className="header-content">
         <NavLink to="/" className="brand" onClick={closeMenu}>
-          <span className="brand-mark" aria-hidden="true">CS</span>
+          <span className="brand-mark" aria-hidden="true">SD</span>
           <span>
             <strong>Course Planner</strong>
-            <span>SDSU Computer Science</span>
+            <span>San Diego State University</span>
           </span>
         </NavLink>
 

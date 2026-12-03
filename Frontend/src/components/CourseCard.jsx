@@ -1,6 +1,6 @@
 import { usePlanner } from "../state/PlannerContext";
 import { sectionsByCourse } from "../data/sections";
-import { describeGroup } from "../lib/prereqs";
+import { describeGroup, prerequisiteText } from "../lib/prereqs";
 import { formatMeetingTime } from "../lib/time";
 import EligibilityBadge from "./EligibilityBadge";
 
@@ -152,7 +152,10 @@ export default function CourseCard({ course, matchingSections }) {
 
         <h2>{course.course_title}</h2>
         <p className="muted small">
-          {course.group ?? course.subjectName}
+          {course.subjectName}
+          {course.requirements.map(
+            (req) => ` · ${req.program} (${req.group})`
+          )}
           {course.career === "Graduate" && " · Graduate"}
           {" · "}
           {sections.length
@@ -196,12 +199,7 @@ export default function CourseCard({ course, matchingSections }) {
           <p>{course.description || "No description provided in the dataset."}</p>
 
           <h3>Prerequisites</h3>
-          <p>
-            {course.prerequisites ||
-              (course.group
-                ? "No prerequisite information provided in the dataset."
-                : "We only have prerequisite data for CS curriculum courses. Check the SDSU catalog.")}
-          </p>
+          <p>{prerequisiteText(course)}</p>
           <PrereqChecklist code={code} />
 
           <h3>Sections</h3>

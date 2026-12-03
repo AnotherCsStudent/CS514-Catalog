@@ -12,7 +12,7 @@ import Blog from "./pages/Blog";
 import ProjectFiles from "./pages/ProjectFiles";
 import "./App.css";
 
-export default function App({ loadError, curriculumError }) {
+export default function App({ loadError, catalogError }) {
   return (
     <div className="app">
       <a href="#main-content" className="skip-link">
@@ -23,13 +23,14 @@ export default function App({ loadError, curriculumError }) {
         {loadError && (
           <p className="callout callout-danger" role="alert">
             The class schedule could not be loaded, so sections are
-            unavailable. Showing the CS curriculum only.
+            unavailable. Showing catalog courses only.
           </p>
         )}
-        {curriculumError && (
+        {catalogError && (
           <p className="callout callout-danger" role="alert">
-            The course database could not be loaded, so requirement groups
-            and prerequisite text are unavailable.
+            The course catalog could not be loaded, so descriptions,
+            prerequisites and major requirements are unavailable. Showing
+            this term’s class schedule only.
           </p>
         )}
         <Routes>
