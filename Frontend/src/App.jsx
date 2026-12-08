@@ -11,6 +11,7 @@ import About from "./pages/About";
 import Blog from "./pages/Blog";
 import ProjectFiles from "./pages/ProjectFiles";
 import "./App.css";
+import Account from "./pages/Account";
 
 export default function App({ loadError, catalogError }) {
   return (
@@ -45,6 +46,7 @@ export default function App({ loadError, catalogError }) {
           <Route path="/blog" element={<Blog />} />
           <Route path="/files" element={<ProjectFiles />} />
           <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="/account" element={<Account />} />
         </Routes>
       </main>
     </div>

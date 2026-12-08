@@ -8,6 +8,7 @@ const primary = [
   { to: "/schedule", label: "My Schedule", showCount: true },
   { to: "/compare", label: "Compare" },
   { to: "/progress", label: "My Courses" },
+  { to: "/account", label: "Account" },
 ];
 
 const project = [

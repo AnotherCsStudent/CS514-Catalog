@@ -18,9 +18,9 @@ export function initialState() {
   };
 }
 
-export function loadState() {
+export function loadState(storageKey = STORAGE_KEY) {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const saved = JSON.parse(localStorage.getItem(storageKey));
     if (saved?.schedules?.length) {
       return {
         ...initialState(),
@@ -31,16 +31,16 @@ export function loadState() {
       };
     }
   } catch {
-    // Storage unavailable or corrupt: start fresh.
+    // Start fresh if the saved planner can't be read.
   }
   return initialState();
 }
 
-export function saveState(state) {
+export function saveState(state, storageKey = STORAGE_KEY) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    localStorage.setItem(storageKey, JSON.stringify(state));
   } catch {
-    // Storage unavailable (private mode): planner still works for the session.
+    // The planner still works for this session if storage is unavailable.
   }
 }
 
@@ -49,7 +49,6 @@ function newItem(code) {
   const sections = sectionsByCourse[code] ?? [];
   return {
     code,
-    // A course with a single section has nothing to choose.
     sectionId: sections.length === 1 ? sections[0].id : null,
     units: course.unitsMin,
   };
@@ -98,7 +97,6 @@ export function plannerReducer(state, action) {
       }));
 
     case "setSection": {
-      // Topics options can carry their own units (e.g. a 1- or 3-unit internship).
       const section = sectionById[action.sectionId];
       return updateItem(state, action.code, {
         sectionId: action.sectionId,
