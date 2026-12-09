@@ -1,88 +1,120 @@
+import { Link } from "react-router-dom";
+
 export default function Overview() {
   return (
     <section className="text-page">
       <h1>Overview & Instructions</h1>
 
       <div className="card">
-        <h2>What is this project?</h2>
+        <h2>Start here</h2>
         <p>
-          A course planner for SDSU students in every major. Search the
-          whole SDSU catalog, see which courses are offered next semester,
-          read their descriptions and prerequisites, and build a
-          conflict-free schedule.
+          Course Planner helps SDSU students find courses and build a weekly
+          schedule. If you’re planning for next semester, start with{" "}
+          <Link to="/">Find Courses</Link> to see what’s being offered. If
+          you’re looking ahead or want to read about a specific class, open{" "}
+          <Link to="/catalog">All Courses</Link> to browse the full catalog.
+        </p>
+        <p>
+          Students in any major can build schedules and track completed
+          courses. Computer Science students can also use the major
+          requirements checklist to see how their coursework fits into the
+          major.
         </p>
       </div>
 
       <div className="card">
         <h2>How to plan your semester</h2>
-        <ol className="steps">
+
+        <ol>
           <li>
-            Open <strong>My Courses</strong> and add the courses you have
-            completed, in any subject, by code or title. Computer Science
-            majors can also check them off on the major requirements
-            checklist.
+            <p>
+              <strong>Add the courses you’ve completed.</strong> Sign in on
+              the <Link to="/account">Account</Link> page to keep your
+              schedules and progress under your own account. Then open{" "}
+              <Link to="/progress">My Courses</Link> and add completed courses
+              by code or title. If you’re a Computer Science major, you can
+              also check courses off your major requirements list.
+            </p>
           </li>
+
           <li>
-            On <strong>Find Courses</strong>, search by code, title, or
-            subject and filter by subject, major requirement, level, or “Only
-            courses I can take”. Use
-            “Time & day filters” to limit days, times, format, or open seats.
+            <p>
+              <strong>Find classes that fit your plan.</strong> On{" "}
+              <Link to="/">Find Courses</Link>, search by course code, title,
+              or subject. Narrow the results by subject, level, or major
+              requirement. Use “Only courses I can take” to filter using your
+              completed coursework. Open “Time & day filters” if you need
+              classes on certain days, within a time range, in a particular
+              format, or with open seats.
+            </p>
           </li>
+
           <li>
-            Use <strong>All Courses</strong> to browse the full catalog,
-            including courses that are not offered next semester.
+            <p>
+              <strong>Check the details and add a course.</strong> Open
+              “Details, prerequisites & sections” to read the prerequisites
+              and review the available class options. Some options include
+              more than one meeting, such as a lecture and its lab. Select
+              “Add to schedule” when you’re ready.
+            </p>
           </li>
+
           <li>
-            Select “Add to schedule”. Open “Details, prerequisites &
-            sections” on a course to see missing prerequisites and pick a
-            class option. An option can bundle several classes, such as a
-            lecture and its lab.
+            <p>
+              <strong>Check your week for time conflicts.</strong> Open{" "}
+              <Link to="/schedule">My Schedule</Link> to see your classes on
+              the weekly calendar. You can choose sections yourself or use
+              “Auto-arrange sections” to look for a combination that fits
+              without overlapping meetings.
+            </p>
           </li>
+
           <li>
-            Open <strong>My Schedule</strong> to see the weekly calendar.
-            Choose sections, or select “Auto-arrange sections” to find a
-            combination with no time conflicts.
+            <p>
+              <strong>Compare your options.</strong> Use “New” to start
+              another schedule or “Duplicate” to try a change while keeping
+              your original plan. Open <Link to="/compare">Compare</Link> to
+              see the differences before deciding which schedule you prefer.
+            </p>
           </li>
+
           <li>
-            Use New or Duplicate to build alternative plans, then compare them
-            on <strong>Compare</strong>.
-          </li>
-          <li>
-            Export your schedule to a calendar app (.ics), copy a share link,
-            or print it.
+            <p>
+              <strong>Export or share your schedule.</strong> Download an
+              .ics file to add your class meetings to a calendar app, copy a
+              share link, or print your schedule.
+            </p>
           </li>
         </ol>
       </div>
 
       <div className="card">
-        <h2>Current limitations</h2>
-        <ul>
-          <li>
-            Class times, rooms, instructors, and seats come from SDSU’s
-            public class search and are refreshed when we re-run our
-            scraper. Seat counts change daily, so confirm on my.SDSU before
-            registering.
-          </li>
-          <li>
-            Prerequisites are checked automatically only for the Computer
-            Science major’s courses, based on our reading of the catalog
-            text. For every other course, read the catalog’s prerequisite
-            text shown on the course. Grades, GPA, instructor consent, and
-            graduate standing are not checked. Always confirm with the
-            official catalog.
-          </li>
-          <li>
-            Schedules and completed courses are saved in this browser only.
-            There are no accounts yet.
-          </li>
-          <li>
-            Course descriptions and prerequisites come from our copy of the
-            SDSU catalog; a few catalog pages could not be read and show a
-            title only. Major requirement lists exist only for Computer
-            Science so far, and they are not a complete list of graduation
-            requirements.
-          </li>
-        </ul>
+        <h2>What to check before registering</h2>
+
+        <p>
+          <strong>Class details and open seats.</strong> Meeting times,
+          rooms, instructors, and seat counts come from SDSU’s public class
+          search. The planner updates when we refresh that data, and seats
+          can fill between updates. Confirm your sections and their
+          availability in my.SDSU before registering.
+        </p>
+
+        <p>
+          <strong>Prerequisites.</strong> The planner checks completed
+          coursework for courses in the Computer Science major based on our
+          reading of the catalog. For other courses, review the prerequisite
+          text in the course details. You’ll also need to verify any minimum
+          grade, GPA, instructor consent, or graduate standing requirement
+          yourself.
+        </p>
+
+        <p>
+          <strong>Catalog and major requirements.</strong> A few courses show
+          only a title because their catalog details were unavailable. Check
+          the official SDSU catalog for those descriptions and prerequisites.
+          The major checklist currently covers Computer Science only. Use the
+          official catalog to confirm your full graduation requirements.
+        </p>
       </div>
     </section>
   );

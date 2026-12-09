@@ -14,8 +14,8 @@ const projectFiles = [
   {
     title: "Technical Document",
     description:
-      "Link to our technical document (needs to be written still)",
-    url: null,
+      "Link to our technical document.",
+    url: "https://github.com/AnotherCsStudent/CS514-Catalog/blob/main/Phase%202%20Technical%20Document.pdf",
   },
 ];
 
